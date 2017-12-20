@@ -8,7 +8,19 @@
 # NavBar
 * `NavBar`
   * Components:
-    * `SessionFormContainer` + `SessionForm`
+    * `Session Form Container` + `Session Form`
 
-## Session
+# Session
 * `Session form container` + `Session form`
+
+# Boards
+* `Boards container` + `Boards`
+
+# Pins
+* `Pins Container` + `Pins`
+
+# Follows
+* `Follows Container` + `Follows`
+
+# Search
+* `Search Container` + `Search`
