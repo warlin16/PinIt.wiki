@@ -24,3 +24,6 @@
 
 # Search
 * `Search Container` + `Search`
+
+# Sign Up 
+* `Sign Up container` + `Sign Up`
