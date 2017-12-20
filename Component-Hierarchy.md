@@ -1,14 +1,14 @@
 # React Component Hierarchy
-  * `Root`
-    * `App`
-      * `NavBar`
-      * `Main Page`
-      * `Footer`
+* `Root`
+  * `App`
+    * `NavBar`
+    * `Main Page`
+    * `Footer`
 
 # NavBar
-  * `NavBar`
-    * `Components:`
-      * `SessionFormContainer` + `SessionForm`
+* `NavBar`
+  * Components:
+    * `SessionFormContainer` + `SessionForm`
 
 ## Session
-  * `Session form container` + `Session form`
+* `Session form container` + `Session form`
