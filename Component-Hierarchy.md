@@ -1,9 +1,9 @@
 # React Component Hierarchy
 * Root
-* App
-* NavBar
-* Main Page
-* Footer
+  * App
+    * NavBar
+    * Main Page
+    * Footer
 
 # NavBar
 * NavBar
