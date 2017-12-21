@@ -2,10 +2,10 @@
 
 * ![Pins show page](https://i.imgur.com/I5mgxju.png)
 
-* ![User show page and Users board index](https://imgur.com/Ft0Bxje)
+* ![User show page and Users board index](https://i.imgur.com/Ft0Bxje.png)
 
-* ![Users pin and pins index](https://imgur.com/IuU5Yyz)
+* ![Users pin and pins index](https://i.imgur.com/IuU5Yyz.png)
 
-* ![Session form ](https://imgur.com/QJV3XQh)
+* ![Session form ](https://i.imgur.com/QJV3XQh.png)
 
-* ![User create and Sign up form](https://imgur.com/VdsF5Fb)
+* ![User create and Sign up form](https://i.imgur.com/VdsF5Fb.png)
