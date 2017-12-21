@@ -1,5 +1,4 @@
-
-***
+```
 {
   entities: {
     boards: {
@@ -62,3 +61,4 @@
     img_url: "some_uploaded_image.jpg"
   }
 }
+```
