@@ -1,1 +1,1 @@
-![alt text](file:///Users/Warlin/Downloads/New%20Project/Footer.png)
+![alt text](//Users/Warlin/Downloads/New%20Project/Footer.png)
