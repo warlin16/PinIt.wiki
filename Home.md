@@ -1,3 +1,3 @@
 Welcome to the PinIt wiki!
 
-# [PinIt Live!(pending)]
+# PinIt Live!(pending)
