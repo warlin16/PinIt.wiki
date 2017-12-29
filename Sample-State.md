@@ -88,8 +88,6 @@
   },
   session: {
     id: 57,
-    username: "Warlin1102",
-    img_url: "some_uploaded_image.jpg"
   }
 }
 ```
