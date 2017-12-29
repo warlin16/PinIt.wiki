@@ -29,5 +29,5 @@
 | `description` | string | not null | 
 | `url` | string | not null |
 | `author_id` | integer | not null indexed foreign key(user) |
-| `board_id` | integer | not null indexed foreign key(board |
+| `board_id` | integer | indexed foreign key(board |
 
