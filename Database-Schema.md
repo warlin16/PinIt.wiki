@@ -19,10 +19,7 @@
 | `ID` | integer | not null primary key|
 | `author_id`| integer| not null indexed foreign key(user) | 
 | `description`| string or text | not null |
-| `pin_ids` | integer | default: [] array: true |
 | `title` | string | not null |
-
-`pin_ids` - is for the pins 'pinned' to that specific board
 
 ## pins
 |Column name| Data type | Details |
