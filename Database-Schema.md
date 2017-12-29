@@ -6,7 +6,6 @@
 | `email` | string | not null indexed unique |
 | `password_digest`| string | not null |
 | `session_token` | string | not null |
-| `img_url` | string | |
 | `follows` | integer | default: [] array: true |
 | `following` | integer | default: [] array: true |
 
