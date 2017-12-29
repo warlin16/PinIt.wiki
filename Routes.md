@@ -32,5 +32,3 @@
 ##  `follows`
   * `GET /api/user/followers` - returns users following that user
   * `GET /api/user/following` - returns users the user is following
-  * `POST /api/user/follow` - follow a user
-  * `DELETE /api/user/follow` - unfollow a user
