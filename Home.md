@@ -1,6 +1,6 @@
 Welcome to the PinIt wiki!
 
-# PinIt Live!(http://aa-pinit.herokuapp.com/#/)
+# [PinIt Live!](http://aa-pinit.herokuapp.com/#/)
 
 * ### [Component Hierachy](https://github.com/warlin16/PinIt/wiki/Component-Hierarchy)
 
